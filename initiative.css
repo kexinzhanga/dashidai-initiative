@@ -153,6 +153,13 @@ footer,.confirm{margin-top:auto;border-top:1px solid #323447;background:#141622;
 .advance{gap:9px}
 .advance .main:first-child{width:39%;flex-shrink:0;color:#efe4d6}
 .advance .primary{flex-direction:row-reverse}
+.strip .finishTurn{width:83px;flex-shrink:0;background:linear-gradient(160deg,#fff1bd,#edb971);border-radius:9px;border:1px solid #fff2ce;color:#36202a;font-size:13px;font-weight:700;padding:8px 0;box-shadow:0 0 0 2px #4f332a,0 1px 10px #fb3a}
+.strip .finishTurn:hover{filter:brightness(1.14)}
+.strip .compact .finishTurn{font-size:12px;width:63px}
+.seenEffects{margin:8px 15px 0;display:flex;gap:6px;overflow-x:auto;min-height:31px;flex-shrink:0;scrollbar-width:thin}
+.seenEffects span{display:inline-flex;align-items:center;white-space:nowrap;gap:8px;font-size:12px;color:#e0dfef;background:#232235;border:1px solid #443d53;border-radius:7px;height:27px;padding-inline:8px}
+.seenEffects .stack b{color:#89dfd0}
+.seenEffects .timed b{color:#f1cc83}
 .panel button:focus-visible{outline-offset:-2px}
 @media(max-width:355px){
  .tools,.captions,.turn,.fog{margin-inline:9px}
