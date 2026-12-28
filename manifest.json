@@ -1,0 +1,15 @@
+{
+  "name": "大时代先攻",
+  "version": "0.1.0",
+  "manifest_version": 1,
+  "description": "按场景保存战斗轮次与先攻顺序。战图顶部显示棋子头像，交叉剑标记当前行动者。",
+  "icon": "https://kexinzhanga.github.io/dashidai-initiative/initiative.svg",
+  "background_url": "https://kexinzhanga.github.io/dashidai-initiative/background.html",
+  "action": {
+    "title": "大时代先攻",
+    "icon": "https://kexinzhanga.github.io/dashidai-initiative/initiative.svg",
+    "popover": "https://kexinzhanga.github.io/dashidai-initiative/panel.html",
+    "width": 392,
+    "height": 615
+  }
+}
