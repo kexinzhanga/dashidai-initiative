@@ -52,15 +52,14 @@ button svg{flex-shrink:0}
 .compact .amount{bottom:2px;padding-inline:3px}
 .acting .amount{color:#2d1921;background:linear-gradient(#fff3bb,#eeb95a);border-color:#fff2a6}
 .spent .amount{color:#aaa5ab;border-color:#736659}
-.stepper{gap:3px;flex:none;margin-right:8px}
+.stepper{gap:3px;flex:none;width:65px;margin-right:8px}
 .step{color:#e3c993;width:31px;height:34px;border:1px solid #74604d;border-radius:7px;background:linear-gradient(#413444,#262334)}
 .step svg{stroke-width:2.5}
 .step.gold,.finishTurn{color:#38211b;background:linear-gradient(145deg,#fff3c2,#edbb72 88%);border:1px solid #ffeab9;box-shadow:inset 0 0 0 1px #b98445,0 1px 5px #080516}
-.finishTurn{flex:none;gap:5px;margin-right:9px;width:94px;height:36px;border-radius:8px;font-size:13px;font-weight:700}
-.finishTurn svg{stroke-width:2.6}
-.compact .finishTurn{width:63px;font-size:12px;height:30px}
-.compact .finishTurn svg{display:none}
-.compact .stepper{margin-right:6px}
+.finishTurn{width:100%;height:36px;border-radius:8px;font-size:13px;font-weight:700}
+.turnFlag{font-size:12px;color:var(--gold);letter-spacing:.06em;white-space:nowrap}
+.compact .finishTurn{font-size:11px;height:30px}
+.compact .stepper{width:51px;margin-right:6px}
 .compact .step{width:24px;height:29px}
 .step:hover:enabled,.finishTurn:hover{filter:brightness(1.17) drop-shadow(0 0 3px #ffbb6399)}
 .nameplate{max-width:90%;width:max-content;min-width:122px;margin:0 auto;position:relative;isolation:isolate;font-size:var(--label);height:calc(var(--label) + 11px);padding:0 24px 1px;filter:drop-shadow(0 2px 3px #080713bb);letter-spacing:.075em;font-weight:600;gap:6px;color:#ffe1a7}
@@ -110,7 +109,8 @@ h1,h2{font:700 18px/1.3 var(--serif);letter-spacing:.1em;color:#fff1d7}
 .panel .primary:hover:enabled{background:#ffe2ab;color:#402112;border-color:#ffe8bc}
 .captions,.entryline{display:grid;align-items:center;gap:8px}
 .manager{grid-template-columns:minmax(0,1fr) 48px 54px 30px}
-.viewer{grid-template-columns:minmax(0,1fr) 55px}
+.viewer{grid-template-columns:minmax(0,1fr) 48px 54px}
+.modifier{text-align:center;font-variant-numeric:tabular-nums;color:#d4ced0}
 .captions{margin:8px 16px 6px;padding:0 9px;color:#aeb1c7;font-size:12px;line-height:21px;text-align:center}
 .captions span:first-child{text-align:left}
 .captions b{font-size:11px;font-weight:600;color:#d0cfde;margin-left:4px;border-radius:6px;background:#2e3045;padding:1px 6px}
@@ -190,6 +190,7 @@ footer,.confirm{margin-top:auto;border-top:1px solid #323447;background:#141622;
  .modes button{padding-inline:6px;font-size:11px}
  .roster{padding-inline:9px}
  .manager{grid-template-columns:minmax(0,1fr) 42px 46px 26px}
+ .viewer{grid-template-columns:minmax(0,1fr) 42px 46px}
  .entryline,.captions{gap:5px;padding-inline:7px}
  .entryline .who{gap:6px}.rank{min-width:13px;font-size:10px}.brand{gap:6px}.panel h1{font-size:16px}.panel .positionBtn{padding-inline:6px}.panel header{padding-inline:10px}
  .who .face{flex-basis:32px;height:32px}
