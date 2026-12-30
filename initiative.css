@@ -354,3 +354,41 @@ button:is(.primary,.main,.goldBtn,.gold,.finishTurn):enabled:hover{filter:bright
 .compact .finishTurn{font-size:11px}
 .strip .step.gold,.strip .finishTurn{border-color:#dbb568}
 @media(max-width:355px){.panel .tools{gap:4px;margin-inline:8px}.panel .tools button{padding-inline:6px}}
+/* No rectangular substrate behind the portraits. */
+html:has(.strip),body.strip,body.strip #app:not(.orderPanel),.strip .track,.strip .ribbon{background:transparent!important;box-shadow:none!important;border:0!important;color-scheme:normal}
+.strip #app{--rail:104px;--face:52px;--unit:62px;--blade:23px;padding:0}
+.strip #app.compact{--rail:79px;--face:38px;--unit:46px;--blade:19px;padding:0}
+.strip .ribbon{padding:0;display:block;filter:none}
+.strip .ribbon:before{inset:50% 3%;height:1px;clip-path:none;background:linear-gradient(90deg,transparent,#dfba77 12%,#aa8750 40%,#f7cf82 50%,#aa8750 60%,#dfba77 88%,transparent)}
+.strip .ribbon:after{display:none}
+.strip .round,.strip .stepper{position:absolute;z-index:4;top:50%;transform:translateY(-50%);margin:0}
+.strip .round{left:10px;cursor:pointer}
+.strip .round:hover{filter:brightness(1.32)}
+.strip .stepper{right:6px;width:72px}
+.strip .compact .round{left:3px}
+.strip .compact .stepper{right:1px;width:57px}
+.strip .turnFlag,.strip .yourTurn,.strip .stepper.gameMaster .step{padding:2px 4px;line-height:16px;color:#ffe2a7;background:var(--band);border:1px solid #8b7049;text-shadow:none;white-space:nowrap}
+.strip .compact .yourTurn{line-height:12px;letter-spacing:0}
+.strip .track{position:absolute;inset:0;overflow:hidden;mask-image:none;display:block}
+.strip .track .portrait{position:absolute;top:0;left:calc(50% + var(--shift) - var(--unit)/2);margin:0;width:var(--unit);background:none;box-shadow:none;padding:0;border:none}
+.strip .track .acting{z-index:2}
+.strip .track .acting .frame{width:calc(var(--face)*1.5);height:calc(var(--face)*1.5);flex-shrink:0}
+.strip .track .portrait:not(.acting) .amount{bottom:calc((var(--rail) - var(--face))/2 - 8px)}
+.strip .track .portrait .corner{top:calc((var(--rail) - var(--face))/2 - 3px)}
+.strip .track .acting .crest{top:2px;right:-9px}
+.strip .nameplate{margin-top:1px;filter:none}
+.strip #app.orderPanel{display:flex;flex-direction:column;color:var(--vellum);background:var(--ground);border:1px solid #a18551;box-shadow:var(--slab-edge);padding:3px}
+.orderPanel header,.orderLine{display:flex;align-items:center;gap:10px;padding:0 10px}
+.orderPanel header{height:48px;flex-shrink:0;border-bottom:1px solid var(--rim);background:var(--band);font:16px var(--title);color:var(--highlight)}
+.orderPanel header span{margin-left:auto;font-size:14px}
+.exitOrder{width:29px;height:29px}
+.orderList{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.orderLine{height:48px;width:100%;border-bottom:1px solid var(--seam);text-align:left;gap:8px}
+.orderLine .face{width:34px;height:34px;flex-shrink:0;border:1px solid var(--rim)}
+.orderLine>span:not(.face){min-width:0;overflow:hidden;text-overflow:ellipsis;flex:1}
+.orderLine small,.orderLine b{min-width:20px;color:var(--highlight);font:16px Georgia,serif;text-align:center}
+.orderLine small{color:var(--low);font-size:13px}
+.orderLine em{font:12px var(--title);color:var(--highlight)}
+.orderLine.current,.orderLine:hover{background:var(--bronze)}
+.orderLine.current{box-shadow:inset 3px 0 #ebc476}
+
