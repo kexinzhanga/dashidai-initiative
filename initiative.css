@@ -234,3 +234,11 @@ footer,.confirm{margin-top:auto;border-top:1px solid #323447;background:#141622;
 .posActions small{font-size:11px;color:#b9bbcf}
 .posActions .primary{padding-inline:16px}
 @media(max-width:307px){.axis label{font-size:0}.posActions small{max-width:60px}.positionBox{padding-inline:12px}}
+
+.stepper.myTurn,.stepper.gameMaster{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:3px}
+.stepper.gameMaster .step{height:19px;width:100%;border:0;background:#1a1824}
+.stepper.gameMaster .step svg{height:15px}.stepper .finishTurn{height:28px;line-height:1;padding:0 2px}
+.yourTurn{background:#171827;border:1px solid #b99557;border-radius:7px;color:#ffdb88;font-size:12px;line-height:20px;width:100%;text-align:center;white-space:nowrap}
+.compact .yourTurn{font-size:10px;line-height:16px}.compact .stepper .finishTurn{height:23px;padding:0;font-size:11px}.compact .stepper.gameMaster .step{height:16px}
+.myTurn .finishTurn{box-shadow:0 0 11px #ffbc5966}
+
