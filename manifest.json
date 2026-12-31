@@ -1,6 +1,6 @@
 {
   "name": "大时代先攻",
-  "version": "0.5.3",
+  "version": "0.6.0",
   "manifest_version": 1,
   "description": "战图顶部显示先攻和当前行动者。可操作棋子的玩家可结束当前回合，DM 可随时接管。与大时代状态联动计时。",
   "icon": "https://kexinzhanga.github.io/dashidai-initiative/initiative.svg",
